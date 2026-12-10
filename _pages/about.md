@@ -11,7 +11,7 @@ redirect_from:
 I’m Jinqing Lian, a final-year Ph.D. student majoring in Computer Science at Beijing University of Posts and Telecommunications. 
 I am very fortunate to be advised by Prof. [Yingxia Shao](https://shaoyx.github.io/). 
 
-My research interest lies in Data Infra, Knobs Tuning of Databases and text2SQL. 
+My research interest lies in Data Infra, Knobs Tuning of Distributed Stream Data Processing Systems and text2SQL. 
 
 
 **我将在 2027 年进入业界就业市场**

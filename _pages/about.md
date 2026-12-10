@@ -48,7 +48,7 @@ Technique Report, <font color=Blue>Deployed on Alibaba</font>
 
 Experience
 ======
-- Alibaba HappyHorse Infra, **AliStar Program Intern** supervised by [Dr. Weiran Liu](https://scholar.google.com/citations?user=0w_EKL0AAAAJ&hl=zh-CN&oi=ao), Yan Zhang and Jiamang Wang.
+- Alibaba HappyWan Infra, **AliStar Program Intern** supervised by [Dr. Weiran Liu](https://scholar.google.com/citations?user=0w_EKL0AAAAJ&hl=zh-CN&oi=ao), Yan Zhang and Jiamang Wang.
   - Data Infra && Lossless compression
   - Dates Employed: Aug.2025 - Now
   - Location Beijing, China

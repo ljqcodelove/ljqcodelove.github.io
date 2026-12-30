@@ -64,7 +64,7 @@ Experience
     - Dates Employed: Aug. 2023 - Dec. 2023
     - Remote
 
-- Tencent TEG **Rhino-Bird Talent Program Intern**, Oceanus (Apache Flink in Tencent) team, supervised by [Dr. Xiaogang Shi](https://scholar.google.com/citations?user=W_N7_3cAAAAJ&hl=zh-CN&oi=ao) (阿里星, [in](https://www.linkedin.com/in/xiaogang-shi-8467a9a8/?originalSubdomain=cn)).
+- Tencent TEG Research Intern, Oceanus (Apache Flink in Tencent) team, supervised by [Dr. Xiaogang Shi](https://scholar.google.com/citations?user=W_N7_3cAAAAJ&hl=zh-CN&oi=ao) (阿里星, [in](https://www.linkedin.com/in/xiaogang-shi-8467a9a8/?originalSubdomain=cn)).
     - Apache Flink
     - Dates Employed: Nov. 2020 - Mar. 2023
     - Location Beijing, China
